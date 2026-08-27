@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reproductor Morris</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_search">Buscar</string>
+    <string name="nav_playlists">Playlists</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Library -->
+    <string name="library_tab_songs">Canciones</string>
+    <string name="library_tab_albums">Álbumes</string>
+    <string name="library_tab_artists">Artistas</string>
+    <string name="library_permission_title">Se necesita permiso para acceder a tu música</string>
+    <string name="library_permission_grant">Conceder permiso</string>
+    <string name="library_empty">No se encontraron canciones</string>
+    <string name="unknown">Desconocido</string>
+
+    <!-- Player -->
+    <string name="player_play">Reproducir</string>
+    <string name="player_pause">Pausa</string>
+    <string name="player_next">Siguiente</string>
+    <string name="player_prev">Anterior</string>
+    <string name="player_no_track">Sin pista</string>
+    <string name="player_album_art">Carátula</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Buscar por título, artista o álbum</string>
+
+    <!-- Playlists -->
+    <string name="playlists_create">Crear playlist</string>
+    <string name="playlists_new_title">Nueva playlist</string>
+    <string name="playlists_name_label">Nombre</string>
+    <string name="playlists_create_confirm">Crear</string>
+    <string name="playlists_cancel">Cancelar</string>
+    <string name="playlists_delete">Eliminar</string>
+    <string name="playlists_remove_track">Quitar</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_coming_soon">Próximamente: tema, calidad de audio, carpeta de música, ecualizador.</string>
+</resources>
